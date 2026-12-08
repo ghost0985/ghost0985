@@ -2,7 +2,6 @@ Frontend developer transitioning into cybersecurity 🔐
 
 - 🔭 Learning: networking, Linux, security fundamentals
 - 🛠️ Stack: React, Next.js, TypeScript, Tailwind CSS
-- 🌍 Nevada, USA
 - 🖥️ [Portfolio](https://loganheath-sky-portfolio.vercel.app/)
 - ✉️ [loganheath90@gmail.com](mailto:loganheath90@gmail.com)
 
